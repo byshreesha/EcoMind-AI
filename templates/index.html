@@ -1,0 +1,453 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#050b08">
+
+    <title>EcoMind AI | Energy Conservation Assistant</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <!-- Animated forest background -->
+    <div class="scene">
+        <div class="forest-image"></div>
+        <div class="forest-shade"></div>
+        <div class="ambient ambient-one"></div>
+        <div class="ambient ambient-two"></div>
+        <div class="light-rays"></div>
+
+        <div class="tree tree-left"></div>
+        <div class="tree tree-right"></div>
+        <div class="tree tree-far-left"></div>
+        <div class="tree tree-far-right"></div>
+
+        <div class="particle-field" id="particle-field"></div>
+
+        <div class="floating-leaf leaf-one">✦</div>
+        <div class="floating-leaf leaf-two">❧</div>
+        <div class="floating-leaf leaf-three">✦</div>
+        <div class="floating-leaf leaf-four">❧</div>
+    </div>
+
+    <!-- Sidebar overlay -->
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+
+        <div class="sidebar-header">
+
+            <div class="sidebar-brand">
+                <div class="brand-mark">E</div>
+
+                <div>
+                    <strong>Eco<span>Mind</span> AI</strong>
+                    <small>ENERGY INTELLIGENCE</small>
+                </div>
+            </div>
+
+            <button class="icon-button"
+                    id="close-sidebar"
+                    aria-label="Close sidebar">✕</button>
+
+        </div>
+
+        <button class="new-chat-button" id="new-chat-button">
+            <span>＋</span> New conversation
+        </button>
+
+        <div class="history-heading">
+            <span>RECENT CONVERSATIONS</span>
+            <span class="history-count" id="history-count">0</span>
+        </div>
+
+        <div class="chat-history-list" id="chat-history-list">
+            <div class="empty-history">
+                <span>◷</span>
+                Your previous conversations will appear here.
+            </div>
+        </div>
+
+        <div class="sidebar-bottom">
+
+            <a href="#home" class="sidebar-link" id="home-link">
+                <span>⌂</span> Home
+            </a>
+
+            <a href="#assistant" class="sidebar-link" id="assistant-link">
+                <span>✧</span> AI Assistant
+            </a>
+
+            <div class="sidebar-profile">
+                <div class="profile-icon">E</div>
+
+                <div>
+                    <strong>EcoMind Assistant</strong>
+                    <small>Your energy companion</small>
+                </div>
+
+                <span class="online-dot"></span>
+            </div>
+
+        </div>
+    </aside>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+
+        <div class="nav-left">
+
+            <button class="menu-button glass-button"
+                    id="menu-button"
+                    aria-label="Open sidebar">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <a href="#home" class="brand">
+
+                <div class="brand-mark">E</div>
+
+                <div>
+                    <span class="brand-name">
+                        Eco<span class="brand-accent">Mind</span> AI
+                    </span>
+
+                    <span class="brand-caption">
+                        ENERGY CONSERVATION ASSISTANT
+                    </span>
+                </div>
+
+            </a>
+        </div>
+
+        <div class="nav-center">
+            <span class="nav-indicator">●</span>
+            INTELLIGENT SUSTAINABILITY
+        </div>
+
+        <a href="#assistant" class="nav-button glass-button">
+            Explore assistant <span>↗</span>
+        </a>
+
+    </nav>
+
+    <!-- Main content -->
+    <main class="main-layout" id="home">
+
+        <!-- Hero section -->
+        <section class="hero-section">
+
+            <div class="eyebrow">
+                <span class="eyebrow-line"></span>
+                THE FUTURE IS SUSTAINABLE
+            </div>
+
+            <h1>
+                Live smarter.<br>
+                Leave a <span class="hero-highlight">lighter</span><br>
+                footprint.
+            </h1>
+
+            <p class="hero-description">
+                Discover smarter ways to use energy, reduce electricity
+                consumption and build a more sustainable future.
+                Your personal energy companion starts here.
+            </p>
+
+            <div class="hero-actions">
+
+                <a href="#assistant" class="primary-button">
+                    Meet your AI assistant <span>↗</span>
+                </a>
+
+                <div class="hero-note">
+                    <span class="mini-orbit">✧</span>
+                    Smarter energy. Better tomorrow.
+                </div>
+
+            </div>
+
+            <div class="eco-stats">
+
+                <div class="stat-item">
+                    <span class="stat-icon">⌁</span>
+
+                    <div>
+                        <strong>SMARTER LIVING</strong>
+                        <small>Everyday energy habits</small>
+                    </div>
+                </div>
+
+                <div class="stat-divider"></div>
+
+                <div class="stat-item">
+                    <span class="stat-icon">♧</span>
+
+                    <div>
+                        <strong>GREENER FUTURE</strong>
+                        <small>Conscious consumption</small>
+                    </div>
+                </div>
+
+                <div class="stat-divider"></div>
+
+                <div class="stat-item">
+                    <span class="stat-icon">✧</span>
+
+                    <div>
+                        <strong>AI POWERED</strong>
+                        <small>Practical guidance</small>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="hero-bottom">
+                <span>ENERGY AWARENESS</span>
+                <span>●</span>
+                <span>ENVIRONMENT FIRST</span>
+            </div>
+
+        </section>
+
+        <!-- Chat assistant -->
+        <section class="assistant-section" id="assistant">
+
+            <div class="assistant-heading">
+
+                <div>
+                    <span class="section-kicker">
+                        YOUR PERSONAL ENERGY COMPANION
+                    </span>
+
+                    <h2>Let's talk <span>energy.</span></h2>
+                </div>
+
+                <button class="clear-button glass-button"
+                        id="clear-chat-button">
+                    ↻ Clear chat
+                </button>
+
+            </div>
+
+            <div class="chat-panel" id="chat-panel">
+
+                <div class="chat-top">
+
+                    <div class="assistant-identity">
+
+                        <div class="avatar-wrap">
+                            <div class="avatar">E</div>
+                            <div class="avatar-glow"></div>
+                            <span class="avatar-status"></span>
+                        </div>
+
+                        <div>
+                            <strong>EcoMind Assistant</strong>
+
+                            <span class="assistant-subtitle">
+                                <span class="green-dot">●</span>
+                                Here to help you save energy
+                            </span>
+                        </div>
+
+                    </div>
+
+                    <div class="secure-label">
+                        ✧ ENERGY INTELLIGENCE
+                    </div>
+
+                </div>
+
+                <!-- Chat messages -->
+                <div id="chat-box">
+
+                    <div class="welcome-screen" id="welcome-screen">
+
+                        <div class="welcome-orb">
+                            <div class="orb-core">E</div>
+                            <div class="orb-ring"></div>
+                        </div>
+
+                        <span class="welcome-kicker">
+                            WELCOME TO ECOMIND
+                        </span>
+
+                        <h3>Make every <span>watt</span> count.</h3>
+
+                        <p>
+                            I'm your personal energy companion. Ask me about
+                            electricity, smarter habits, solar power or ways
+                            to reduce your energy bill. Let's make every watt count.
+                        </p>
+
+                        <div class="suggestion-heading">
+                            TRY ASKING ME
+                        </div>
+
+                        <div class="suggestion-grid">
+
+                            <button class="suggestion-card"
+                                    data-question="How can I save electricity at home?">
+
+                                <span class="suggestion-icon">⌂</span>
+
+                                <span class="suggestion-copy">
+                                    <strong>Save electricity</strong>
+                                    <small>Simple tips for your home</small>
+                                </span>
+
+                                <span class="suggestion-arrow">↗</span>
+
+                            </button>
+
+                            <button class="suggestion-card"
+                                    data-question="How can I reduce my electricity bill?">
+
+                                <span class="suggestion-icon">₹</span>
+
+                                <span class="suggestion-copy">
+                                    <strong>Reduce power bills</strong>
+                                    <small>Spend less on electricity</small>
+                                </span>
+
+                                <span class="suggestion-arrow">↗</span>
+
+                            </button>
+
+                            <button class="suggestion-card"
+                                    data-question="What are the benefits of solar energy?">
+
+                                <span class="suggestion-icon">☼</span>
+
+                                <span class="suggestion-copy">
+                                    <strong>Solar energy</strong>
+                                    <small>Explore clean energy</small>
+                                </span>
+
+                                <span class="suggestion-arrow">↗</span>
+
+                            </button>
+
+                            <button class="suggestion-card"
+                                    data-question="How much electricity does an AC consume?">
+
+                                <span class="suggestion-icon">❄</span>
+
+                                <span class="suggestion-copy">
+                                    <strong>Appliance usage</strong>
+                                    <small>Understand energy consumption</small>
+                                </span>
+
+                                <span class="suggestion-arrow">↗</span>
+
+                            </button>
+
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Voice, attachment and text input -->
+                <div class="chat-input-area">
+
+                    <div class="input-shell">
+
+                        <span class="input-leaf">✧</span>
+
+                        <!-- Microphone -->
+                        <button
+                            type="button"
+                            id="audio-mic-button"
+                            class="audio-mic-button"
+                            title="Speak your question"
+                            aria-label="Start voice input">
+                            🎙️
+                        </button>
+
+                        <!-- Attachment button -->
+                        <button
+                            type="button"
+                            id="attach-file-button"
+                            class="audio-mic-button"
+                            title="Attach images or documents"
+                            aria-label="Attach files">
+                            📎
+                        </button>
+
+                        <!-- Hidden file picker -->
+                        <input
+                            type="file"
+                            id="file-input"
+                            multiple
+                            accept=".jpg,.jpeg,.png,.webp,.pdf,.docx,.txt,.csv,.xlsx,.pptx"
+                            hidden
+                        >
+
+                        <input
+                            type="text"
+                            id="user-input"
+                            placeholder="Ask me anything about energy..."
+                            autocomplete="off"
+                        >
+
+                        <!-- Send -->
+                        <button id="send-button"
+                                aria-label="Send message">
+                            <span>➤</span>
+                        </button>
+
+                    </div>
+
+                    <div id="audio-status"
+                         class="audio-status"
+                         aria-live="polite"></div>
+
+                    <div class="input-footer">
+
+                        <span>
+                            <span class="footer-spark">✧</span>
+                            Ask. Discover. Save energy.
+                        </span>
+
+                        <span>PRESS ENTER TO SEND</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="assistant-footnote">
+                <span class="footnote-icon">✧</span>
+                Small changes today create a greener tomorrow.
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <span>© 2026 ECOMIND AI</span>
+        <span>POWERING A MORE SUSTAINABLE TOMORROW</span>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+    <script src="{{ url_for('static', filename='audio.js') }}"></script>
+
+</body>
+</html>
