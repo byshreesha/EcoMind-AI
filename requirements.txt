@@ -1,6 +1,5 @@
-
-flask
-openai
+Flask
 python-dotenv
-gunicorn
 google-genai
+gunicorn
+pypdf
